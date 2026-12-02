@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deepan Roy’s portfolio in computer vision and machine learning.">
+  <title>Deepan Roy</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <main class="page" id="portfolio">
+    <header class="bio">
+      <div class="bio-text">
+        <h1 class="name">Deepan Roy</h1>
+        <p>Hi! I'm a software engineer at Stripe, Bengaluru, working on the Verifications team. I'm also working as a research assistant at Boston College, advised by <a href="https://donglaiw.github.io/">Prof. Donglai Wei</a>. I graduated from BITS Pilani with a B.E. in Computer Science in 2026, and was fortunate to work with <a href="https://www.bits-pilani.ac.in/pilani/sandeep-joshi">Prof. Sandeep Joshi</a> there. I'm interested in <strong>weakly supervised learning</strong> and <strong>computer vision</strong>, and their applications in <strong>healthcare</strong>.</p>
+        <p class="bio-links"><a href="mailto:f20220004@pilani.bits-pilani.ac.in">Email</a> / <a href="https://www.linkedin.com/in/deepan-roy-a274ba28b/">LinkedIn</a> / <a href="assets/pdf/deepan_thesis_resume_20261201.pdf" target="_blank" rel="noopener noreferrer">Resume</a> / <a href="https://github.com/droy824">GitHub</a></p>
+      </div>
+      <div class="bio-photo">
+        <div class="portrait">
+          <img src="assets/img/profile.jpg" width="900" height="675" alt="Deepan Roy">
+        </div>
+      </div>
+    </header>
+
+    <section class="content-section" id="experience">
+      <h2 id="research">Research</h2>
+      <div class="papers">
+        <article class="paper">
+          <div class="paper-media"><img src="assets/img/spectrogram.png" width="744" height="660" alt="Spectrogram from the mmWave speech reconstruction project"></div>
+          <div class="paper-info">
+            <h3 id="mmwave-radar-to-speech-enhancement-oct-2025--present"><a href="https://doi.org/10.21437/Interspeech.2026-2330">mmWave Radar Aware Dual-Conditioned GAN for Speech Reconstruction of Signals With Low SNR</a></h3>
+            <p>Jash Karani<sup>*</sup>, Adithya Chittem<sup>*</sup>, <strong>Deepan Roy<sup>*</sup></strong>, Sandeep Joshi</p>
+            <p class="author-note"><small>* These authors contributed equally.</small></p>
+            <p><em>Interspeech</em>, 2026</p>
+            <p><a href="https://rad-gan-demo-site.vercel.app/">project page</a> / <a href="https://arxiv.org/abs/2602.22431">arXiv</a> / <a href="https://github.com/chitadi/RADGAN">code</a></p>
+            <p class="paper-desc">GANs are capable of reconstructing extremely low SNR mmWave signals to intelligible speech.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media"><img loading="lazy" src="assets/img/seg.png" width="854" height="804" alt="3D tubular instance segmentation in biomedical imaging"></div>
+          <div class="paper-info">
+            <h3 id="3d-tubular-instance-segmentation-in-biomedical-imaging-sept-2025--present">3D Tubular Instance Segmentation in Biomedical Imaging</h3>
+            <p>Working with <a href="https://donglaiw.github.io/">Dr. Donglai Wei</a> on global reasoning on 3D biomedical images, specifically on thin, elongated structures which require global pairwise point affinity learning to reason over ambiguous structures.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media paper-media-crop"><a href="https://github.com/user-attachments/assets/c254e7a2-bb27-49ad-a514-7afb48932fc5" aria-label="View full figure: Federated image denoising results"><img loading="lazy" width="500" height="167" alt="Denoised output" src="https://github.com/user-attachments/assets/c254e7a2-bb27-49ad-a514-7afb48932fc5" /></a></div>
+          <div class="paper-info">
+            <h3 id="computational-photography-using-federated-learning-aug-2024--may-2025">Computational Photography using Federated Learning</h3>
+            <p>Research under <a href="https://www.bits-pilani.ac.in/pilani/pratik-narang/">Prof. Pratik Narang</a> related to augmenting computational photography tasks, specifically denoising, with federated learning techniques to solve the problem of limited noisy-clean image pair data. Worked on training and evaluating established approaches like DnCNN, DBSN, and Blind2Unblind on custom noise models in federated setups.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media"><img loading="lazy" width="400" height="400" alt="Surveillance video detection results" src="https://github.com/user-attachments/assets/305f85c1-54b6-4be6-995f-be58355cbc75" /></div>
+          <div class="paper-info">
+            <h3 id="crime-detection-in-surveillance-videos-nov-2023--may-2024"><a href="https://github.com/droy824/anomaly_detection/">Crime Detection in Surveillance Videos</a></h3>
+            <p>Worked on the task of detecting and classifying 10 crime types in the UCF-Crime dataset using YOLOv3 and DeepSORT. Preprocessed 1000+ videos, then designed, trained, and tuned an LSTM model, achieving an AUC score of 62.5%, approaching state-of-the-art performance.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2 id="projects">Projects</h2>
+      <div class="papers">
+        <article class="paper">
+          <div class="paper-media paper-media-crop"><a href="https://github.com/user-attachments/assets/5fee0a27-cef8-4eb6-91cd-27c209c494fd" aria-label="View full figure: Electron microscopy segmentation results"><img loading="lazy" width="448" height="121" alt="Predicted electron microscopy segmentation mask" src="https://github.com/user-attachments/assets/5fee0a27-cef8-4eb6-91cd-27c209c494fd" /></a></div>
+          <div class="paper-info">
+            <h3 id="3d-semantic-segmentation-of-epfl-electron-microscopy-dataset">3D Semantic Segmentation of EPFL Electron Microscopy Dataset</h3>
+            <p>Solved 3D segmentation task on the <a href="https://www.epfl.ch/labs/cvlab/data/data-em/">EPFL Electron Microscopy Dataset</a> using <a href="https://ieeexplore.ieee.org/document/9761519">Morphological Post-Processing</a>, <a href="https://arxiv.org/abs/1809.10486">nnU-Net</a>, and <a href="https://arxiv.org/abs/2306.16925">Foundation Models</a>. Produced a strong baseline Dice score of 94.05% with nnU-Net, then experimented with MIS-FM. Pre-trained PCT-Net using Volume Fusion on the unannotated volume, achieving Dice of 99.93% on the pretext task. Analysed and experimented with preprocessing, Focal Dice, schedulers, and postprocessing to tune downstream training, increasing the Dice score from 42% to 93%.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media"><img loading="lazy" width="395" height="395" alt="Generated handwritten digit samples" src="https://github.com/user-attachments/assets/827aee43-19bf-4d1e-a481-2087a175c094" /></div>
+          <div class="paper-info">
+            <h3 id="implementation-of-conditional-pixelvae-pixelcnn-for-handwritten-digit-generation"><a href="https://github.com/droy824/pixelcnn-in-pytorch">Implementation of Conditional PixelVAE, PixelCNN for Handwritten Digit Generation</a></h3>
+            <p>Implemented the <a href="https://arxiv.org/abs/1601.06759">PixelCNN</a>, <a href="https://arxiv.org/abs/1606.05328">conditional PixelCNN</a>, and <a href="https://arxiv.org/abs/1611.05013">PixelVAE</a> architectures. Extended the PixelVAE architecture by creating a conditional PixelVAE, which achieved strong quantitative performance on binarised MNIST dataset with an average NLL of 0.169 nats per pixel.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media paper-media-crop paper-media-test-plot"><a href="https://github.com/user-attachments/assets/e3ee10d9-b7c1-46df-a4b2-920abba78a42" aria-label="View full figure: Learned decision boundaries"><img loading="lazy" width="495" height="225" alt="Decision boundary on the test set" src="https://github.com/user-attachments/assets/e3ee10d9-b7c1-46df-a4b2-920abba78a42" /></a></div>
+          <div class="paper-info">
+            <h3 id="from-scratch-neural-learning-in-numpy-via-adam-optimisation"><a href="https://github.com/droy824/neural-networks-with-numpy">From-Scratch Neural Learning in NumPy via Adam Optimisation</a></h3>
+            <p>Built forward/backward passes with analytical gradients and gradient descent to study neural learning without frameworks. Re-constructed the Adam optimiser from scratch, yielding 100% test accuracy. Also visualised the model’s predictions via decision boundaries.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>
+    </footer>
+  </main>
+</body>
+</html>
